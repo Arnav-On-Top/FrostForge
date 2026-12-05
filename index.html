@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FrostForge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="snowCanvas"></canvas>
+    <header>
+        <h1>FrostForge</h1>
+        <p>Create your own unique snowflakes!</p>
+    </header>
+    <main>
+        <section class="drawing-area">
+            <h2>Your Snowflake</h2>
+            <canvas id="flakeCanvas" width="500" height="500"></canvas>
+            <div class="buttons">
+                <button id="generateButton">Generate</button>
+                <button id="randomButton">Random</button>
+                <button id="saveButton">Download PNG</button>
+                <button id="galleryButton">Save to Gallery</button>
+            </div>
+        </section>
+        <section class="controls">
+            <h2>Customize Snowflake</h2>
+            <div class="control">
+                <label for="color">Snowflake Color</label>
+                <input type="color" id="color" value="#ffffff">
+            </div>
+            <div class="control">
+                <label for="size">Size: <span id="sizeValue">180</span></label>
+                <input type="range" id="size" min="80" max="220" value="180">
+            </div>
+            <div class="control">
+                <label for="complexity">Complexity: <span id="complexityValue">3</span></label>
+                <input type="range" id="complexity" min="1" max="6" value="3">
+            </div>
+            <div class="control">
+                <label for="thickness">Thickness: <span id="thicknessValue">2</span></label>
+                <input type="range" id="thickness" min="1" max="6" value="2">
+            </div>
+            <div class="control glow-control">
+                <label for="glow">Glow Effect</label>
+                <input type="checkbox" id="glow">
+            </div>
+            <button id="resetButton">Reset Settings</button>
+        </section>
+    </main>
+    <section class="gallery-section">
+        <h2>❄ Your Snowflake Gallery</h2>
+        <div id="gallery" class="gallery"></div>
+    </section>
+    <div id="notification" class="notification" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+</body>
+</html>

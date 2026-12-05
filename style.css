@@ -1,0 +1,211 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+header {
+    text-align: center;
+    padding: 30px 15px;
+    position: relative;
+    z-index: 1;
+}
+header h1 {
+    font-size: 36px;
+    color: skyblue;
+    margin-bottom: 10px;
+}
+header p {
+    color: lightsteelblue;
+}
+main {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 20px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 1;
+}
+.drawing-area,
+.controls {
+    background: darkblue;
+    border: 1px solid steelblue;
+    border-radius: 15px;
+    padding: 25px;
+}
+.drawing-area {
+    text-align: center;
+    width: 550px;
+    max-width: 100%;
+}
+.drawing-area h2,
+.controls h2 {
+    margin-bottom: 20px;
+    color: cyan;
+}
+#flakeCanvas {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    background: black;
+    border-radius: 12px;
+}
+.main-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+button {
+    background: lightskyblue;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+button:hover {
+    background: skyblue;
+    transform: translateY(-2px);
+}
+button:active {
+    transform: scale(0.97);
+}
+.controls {
+    width: 280px;
+}
+.control {
+    margin-bottom: 25px;
+}
+.control label {
+    display: block;
+    margin-bottom: 10px;
+    color: paleturquoise;
+}
+.control select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    background: slateblue;
+    color: white;
+    border: 1px solid steelblue;
+    cursor: pointer;
+}
+.control input[type="range"] {
+    width: 100%;
+    accent-color: skyblue;
+    cursor: pointer;
+}
+.control span {
+    color: azure;
+    font-size: 13px;
+}
+.glow-control {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.glow-control label {
+    margin: 0;
+}
+.glow-control input {
+    width: 20px;
+    height: 20px;
+    accent-color: cyan;
+    cursor: pointer;
+}
+#resetButton {
+    width: 100%;
+    background: darkorchid;
+}
+#resetButton:hover {
+    background: violet;
+}
+.gallery-section {
+    padding: 35px 25px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+.gallery-section h2 {
+    color: cyan;
+    margin-bottom: 10px;
+}
+.gallery-section > p {
+    color: lightblue;
+    margin-bottom: 25px;
+}
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.gallery-item {
+    background: #10243d;
+    border: 1px solid #244664;
+    border-radius: 10px;
+    padding: 12px;
+    width: 180px;
+}
+.gallery-item img {
+    width: 100%;
+    display: block;
+    border-radius: 7px;
+    background: darkmagenta;
+}
+.gallery-item p {
+    margin: 10px 0;
+    color: skyblue;
+    font-size: 14px;
+}
+.gallery-item button {
+    width: 100%;
+    background: darkorchid;
+}
+.gallery-item button:hover {
+    background: lightsteelblue;
+}
+#snowCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+    main {
+        padding: 12px;
+        gap: 15px;
+    }
+    .drawing-area,
+    .controls {
+        width: 100%;
+        padding: 18px;
+    }
+    .main-buttons button {
+        flex: 1 1 100%;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    button {
+        transition: none;
+    }
+}
